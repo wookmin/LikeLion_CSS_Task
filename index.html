@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+
+    <title>Frontend Mentor | Results summary component</title>
+  </head>
+
+  <body>
+    <main class="page">
+      <article class="card" aria-label="Results summary component">
+        <section class="result" aria-labelledby="result-title">
+          <h1 class="result__title" id="result-title">Your Result</h1>
+
+          <div class="score" aria-label="Overall score">
+            <p class="score__num" id="score-num">76</p>
+            <p class="score__outof">of <span id="score-outof">100</span></p>
+          </div>
+
+          <h2 class="result__grade" id="grade">Great</h2>
+
+          <p class="result__desc" id="desc">
+            You scored higher than 65% of the people who have taken these tests.
+          </p>
+        </section>
+
+        <section class="summary" aria-labelledby="summary-title">
+          <h2 class="summary__title" id="summary-title">Summary</h2>
+
+          <ul class="summary__list" id="summary-list" aria-label="Category scores">
+            <!-- Filled by script.js using data.json -->
+          </ul>
+
+          <button class="btn" type="button">Continue</button>
+        </section>
+      </article>
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer">
+        Frontend Mentor
+      </a>.
+      Coded by <a href="#" target="_blank" rel="noopener noreferrer">Your Name Here</a>.
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
