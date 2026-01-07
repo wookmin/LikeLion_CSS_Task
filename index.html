@@ -3,57 +3,93 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./images/favicon-32x32.png"
-    />
-
+    <title>Results summary</title>
     <link rel="stylesheet" href="./style.css" />
-
-    <title>Frontend Mentor | Results summary component</title>
   </head>
 
   <body>
     <main class="page">
-      <article class="card" aria-label="Results summary component">
-        <section class="result" aria-labelledby="result-title">
-          <h1 class="result__title" id="result-title">Your Result</h1>
+      <article class="card">
+        <!-- LEFT -->
+        <section class="result">
+          <p class="result__label">Your Result</p>
 
-          <div class="score" aria-label="Overall score">
-            <p class="score__num" id="score-num">76</p>
-            <p class="score__outof">of <span id="score-outof">100</span></p>
+          <div class="score">
+            <span class="score__big">76</span>
+            <span class="score__small">of 100</span>
           </div>
 
-          <h2 class="result__grade" id="grade">Great</h2>
-
-          <p class="result__desc" id="desc">
+          <h1 class="result__title">Great</h1>
+          <p class="result__desc">
             You scored higher than 65% of the people who have taken these tests.
           </p>
         </section>
 
-        <section class="summary" aria-labelledby="summary-title">
-          <h2 class="summary__title" id="summary-title">Summary</h2>
+        <!-- RIGHT -->
+        <section class="summary">
+          <h2 class="summary__title">Summary</h2>
 
-          <ul class="summary__list" id="summary-list" aria-label="Category scores">
-            <!-- Filled by script.js using data.json -->
+          <ul class="summary__list">
+            <li class="item item--reaction">
+              <div class="item__left">
+                <img
+                  class="item__icon"
+                  src="./assets/images/icon-reaction.svg"
+                  alt=""
+                />
+                <span class="item__name">Reaction</span>
+              </div>
+              <p class="item__score">
+                <span class="strong">80</span><span class="weak"> / 100</span>
+              </p>
+            </li>
+
+            <li class="item item--memory">
+              <div class="item__left">
+                <img
+                  class="item__icon"
+                  src="./assets/images/icon-memory.svg"
+                  alt=""
+                />
+                <span class="item__name">Memory</span>
+              </div>
+              <p class="item__score">
+                <span class="strong">92</span><span class="weak"> / 100</span>
+              </p>
+            </li>
+
+            <li class="item item--verbal">
+              <div class="item__left">
+                <img
+                  class="item__icon"
+                  src="./assets/images/icon-verbal.svg"
+                  alt=""
+                />
+                <span class="item__name">Verbal</span>
+              </div>
+              <p class="item__score">
+                <span class="strong">61</span><span class="weak"> / 100</span>
+              </p>
+            </li>
+
+            <li class="item item--visual">
+              <div class="item__left">
+                <img
+                  class="item__icon"
+                  src="./assets/images/icon-visual.svg"
+                  alt=""
+                />
+                <span class="item__name">Visual</span>
+              </div>
+              <p class="item__score">
+                <span class="strong">72</span><span class="weak"> / 100</span>
+              </p>
+            </li>
           </ul>
 
           <button class="btn" type="button">Continue</button>
         </section>
       </article>
     </main>
-
-    <footer class="attribution">
-      Challenge by
-      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer">
-        Frontend Mentor
-      </a>.
-      Coded by <a href="#" target="_blank" rel="noopener noreferrer">Your Name Here</a>.
-    </footer>
-
-    <script src="./script.js" defer></script>
   </body>
 </html>
