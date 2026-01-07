@@ -1,95 +1,70 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Results summary</title>
-    <link rel="stylesheet" href="./style.css" />
-  </head>
 
-  <body>
-    <main class="page">
-      <article class="card">
-        <!-- LEFT -->
-        <section class="result">
-          <p class="result__label">Your Result</p>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Results summary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
 
-          <div class="score">
-            <span class="score__big">76</span>
-            <span class="score__small">of 100</span>
+<body>
+  <div class="wrap">
+    <div class="card">
+
+      <div class="left">
+        <p class="title-light">Your Result</p>
+
+        <div class="circle">
+          <div class="big">76</div>
+          <div class="small">of 100</div>
+        </div>
+
+        <h1 class="grade">Great</h1>
+        <p class="desc">
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
+      </div>
+
+      <div class="right">
+        <h2 class="title">Summary</h2>
+
+        <div class="row r1">
+          <div class="row-left">
+            <img src="./assets/images/icon-reaction.svg" class="icon" alt="" />
+            <span>Reaction</span>
           </div>
+          <div class="row-right"><b>80</b> <span class="gray">/ 100</span></div>
+        </div>
 
-          <h1 class="result__title">Great</h1>
-          <p class="result__desc">
-            You scored higher than 65% of the people who have taken these tests.
-          </p>
-        </section>
+        <div class="row r2">
+          <div class="row-left">
+            <img src="./assets/images/icon-memory.svg" class="icon" alt="" />
+            <span>Memory</span>
+          </div>
+          <div class="row-right"><b>92</b> <span class="gray">/ 100</span></div>
+        </div>
 
-        <!-- RIGHT -->
-        <section class="summary">
-          <h2 class="summary__title">Summary</h2>
+        <div class="row r3">
+          <div class="row-left">
+            <img src="./assets/images/icon-verbal.svg" class="icon" alt="" />
+            <span>Verbal</span>
+          </div>
+          <div class="row-right"><b>61</b> <span class="gray">/ 100</span></div>
+        </div>
 
-          <ul class="summary__list">
-            <li class="item item--reaction">
-              <div class="item__left">
-                <img
-                  class="item__icon"
-                  src="./assets/images/icon-reaction.svg"
-                  alt=""
-                />
-                <span class="item__name">Reaction</span>
-              </div>
-              <p class="item__score">
-                <span class="strong">80</span><span class="weak"> / 100</span>
-              </p>
-            </li>
+        <div class="row r4">
+          <div class="row-left">
+            <img src="./assets/images/icon-visual.svg" class="icon" alt="" />
+            <span>Visual</span>
+          </div>
+          <div class="row-right"><b>73</b> <span class="gray">/ 100</span></div>
+        </div>
 
-            <li class="item item--memory">
-              <div class="item__left">
-                <img
-                  class="item__icon"
-                  src="./assets/images/icon-memory.svg"
-                  alt=""
-                />
-                <span class="item__name">Memory</span>
-              </div>
-              <p class="item__score">
-                <span class="strong">92</span><span class="weak"> / 100</span>
-              </p>
-            </li>
+        <button class="btn">Continue</button>
+      </div>
+    </div>
+  </div>
+</body>
 
-            <li class="item item--verbal">
-              <div class="item__left">
-                <img
-                  class="item__icon"
-                  src="./assets/images/icon-verbal.svg"
-                  alt=""
-                />
-                <span class="item__name">Verbal</span>
-              </div>
-              <p class="item__score">
-                <span class="strong">61</span><span class="weak"> / 100</span>
-              </p>
-            </li>
-
-            <li class="item item--visual">
-              <div class="item__left">
-                <img
-                  class="item__icon"
-                  src="./assets/images/icon-visual.svg"
-                  alt=""
-                />
-                <span class="item__name">Visual</span>
-              </div>
-              <p class="item__score">
-                <span class="strong">72</span><span class="weak"> / 100</span>
-              </p>
-            </li>
-          </ul>
-
-          <button class="btn" type="button">Continue</button>
-        </section>
-      </article>
-    </main>
-  </body>
 </html>
